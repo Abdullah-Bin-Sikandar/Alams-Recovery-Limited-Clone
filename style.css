@@ -1,0 +1,172 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* background-color: rgb(230, 45, 17);  */
+    /* display: none;    */
+}
+body{
+    background-color: rgb(247, 242, 237);
+}
+
+.navbar{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    padding: 10px 0;
+    gap: 40px;
+    box-shadow: 30px 30px 30px rgba(255, 147, 5, 0.6);
+    position: relative;
+    z-index: 1;
+}
+.navbar .logo img{
+    width: 100px;
+    /* border: 2px solid red; */
+    border-radius: 50%;
+}
+.searchlogo img{
+    width: 30px;
+    filter: invert();
+}
+.menu ul{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 47px;
+    list-style: none;
+}
+.menu li a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
+
+
+
+.section1{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 130px;
+    padding-bottom: 60px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    z-index: 0;
+    color: white;
+}
+.section1 .span2{
+    font-size: 20px;
+}
+.section1 .span1{
+    font-size: 39px;
+    font-weight: bold;
+}
+.section1 .btn button{
+    background-color: brown;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    /* border:none; */
+    border-radius: 10px;
+    cursor: pointer;
+}
+.section1 .btn button:hover{
+    background-color: rgb(107, 174, 230);
+    color: rgb(0, 0, 0);
+    transform: scale(1.1);
+    transition: all 1s ease-in-out;
+    /* box-shadow: 0 0 10px rgba(255, 147, 5, 0.5); */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section2 h1{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 50px;
+    padding-top: 40px;
+}
+.section2 .span1{
+    font-size:20px;
+    font-weight: bolder;
+    padding-top: 13px;
+}
+.section2 .span2{
+    text-align: center;
+    padding-top: 13px;
+}
+.services-container{
+    display: grid;
+    grid-template-areas:
+        "service1 service2 service3"
+        "service4 service5 service6"
+        "service7 service8 .";
+    width: 99%;
+    margin: 0 auto;
+    /* border:2px solid red; */
+    padding-top: 50px;
+    gap: 100px;
+}
+.section2 img{
+    width: 70px;
+}
+.service{
+        margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 70%;
+    /* border:2px solid green; */
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 13px;
+    box-shadow: 0px 1px 20px 0px #a8a7a7;
+}
+.service:hover{
+    transform: translateY(-11px);
+    transition: all .5s ease-in-out;
+
+    box-shadow: 0px 1px 20px 0px #000000;
+}
+.service1{
+    grid-area: service1;
+}
+.service2{
+    grid-area: service2;
+}
+.service3{
+    grid-area: service3;
+}
+.service4{
+    grid-area: service4;
+}
+.service5{
+    grid-area: service5;
+}
+.service6{
+    grid-area: service6;
+}
+.service7{
+    grid-area: service7;
+}
+.service8{
+    grid-area: service8;
+}
